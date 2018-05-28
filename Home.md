@@ -3,5 +3,5 @@ En **CeDIT Lab** estamos trabajando en el armado de un laboratorio de prototipad
 En esta primera etapa nos vas a encontrar tratando de :
 
 * Armar impresoras de bajo costo al alcance de la gente de nuestro barrio, (y por supuesto que impriman muy bien). 
-* Enfocarnos en darle un sentido sustentable a esta tecnología. Usando materiales reciclados o sumándonos a iniciativas contra el uso del plástico. 
+* Enfocarnos en darle un sentido sustentable a esta tecnología. Usando materiales reciclados o sumándonos a iniciativas contra el uso responsable plástico. 
 * Dando cursos a colegios o alumnos con el fin de que mas personas conozcan el potencial de esta tecnología.
